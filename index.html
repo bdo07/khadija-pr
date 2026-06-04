@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Creative | Premium Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/css/tabler.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-md sticky-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">AURA.</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#videos">Videos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#featured">Featured</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section d-flex align-items-center position-relative">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1920&q=80');"></div>
+        <div class="container position-relative text-center fade-in">
+            <span class="hero-subtitle">Photographer & Content Creator</span>
+            <h1 class="hero-title my-3">Capturing the Softness of Light</h1>
+            <a href="#gallery" class="btn btn-luxury mt-3">View Portfolio</a>
+        </div>
+        <div class="scroll-down">
+            <i class="ti ti-chevron-down fs-2"></i>
+        </div>
+    </section>
+
+    <section id="about" class="py-7 section-padding bg-pastel-pink">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-md-5 reveal-left">
+                    <div class="about-img-wrapper position-relative">
+                        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=800&q=80" alt="About Me" class="img-fluid rounded-custom shadow-lg" lazy="loading">
+                        <div class="floating-badge bg-mint text-dark">Creative Mind</div>
+                    </div>
+                </div>
+                <div class="col-md-7 reveal-right">
+                    <div class="card bg-glass p-5 rounded-custom border-0 shadow-sm">
+                        <span class="text-uppercase tracking-wider text-muted small mb-2">The Creator</span>
+                        <h2 class="display-5 font-serif text-dark mb-4">Hi, I'm Khadija</h2>
+                        <p class="lead text-muted mb-4">I craft visual stories through high-fashion photography, minimalist styling, and digital content that resonates with modern aesthetics.</p>
+                        <p class="text-muted mb-5">Based between Paris and Milan, working globally with conscious brands to bring elegant visions to life.</p>
+                        <div class="d-flex gap-3 social-icons">
+                            <a href="#" class="social-btn"><i class="ti ti-brand-instagram"></i></a>
+                            <a href="#" class="social-btn"><i class="ti ti-brand-tiktok"></i></a>
+                            <a href="#" class="social-btn"><i class="ti ti-brand-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="py-7 section-padding">
+        <div class="container">
+            <div class="text-center mb-6 fade-in">
+                <h2 class="display-6 font-serif">Visual Journal</h2>
+                <div class="filter-buttons mt-4 d-flex justify-content-center flex-wrap gap-2">
+                    <button class="btn btn-filter active" data-filter="all">All</button>
+                    <button class="btn btn-filter" data-filter="portrait">Portrait</button>
+                    <button class="btn btn-filter" data-filter="fashion">Fashion</button>
+                    <button class="btn btn-filter" data-filter="lifestyle">Lifestyle</button>
+                    <button class="btn btn-filter" data-filter="travel">Travel</button>
+                </div>
+            </div>
+            
+            <div class="row g-4 masonry-grid reveal-up">
+                <div class="col-md-4 gallery-item" data-category="portrait">
+                    <div class="gallery-card rounded-custom overflow-hidden position-relative">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" class="w-100" alt="Portrait Work" loading="lazy">
+                        <div class="gallery-overlay d-flex align-items-end p-4">
+                            <span class="badge bg-blur text-white">Portrait</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="fashion">
+                    <div class="gallery-card rounded-custom overflow-hidden position-relative">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" class="w-100" alt="Fashion Editorial" loading="lazy">
+                        <div class="gallery-overlay d-flex align-items-end p-4">
+                            <span class="badge bg-blur text-white">Fashion</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="lifestyle">
+                    <div class="gallery-card rounded-custom overflow-hidden position-relative">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" class="w-100" alt="Lifestyle Vibe" loading="lazy">
+                        <div class="gallery-overlay d-flex align-items-end p-4">
+                            <span class="badge bg-blur text-white">Lifestyle</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 gallery-item" data-category="travel">
+                    <div class="gallery-card rounded-custom overflow-hidden position-relative">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=80" class="w-100" alt="Travel Diars" loading="lazy">
+                        <div class="gallery-overlay d-flex align-items-end p-4">
+                            <span class="badge bg-blur text-white">Travel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="videos" class="py-7 section-padding bg-pastel-blue">
+        <div class="container">
+            <div class="text-center mb-6 fade-in">
+                <h2 class="display-6 font-serif">Motion & Stories</h2>
+            </div>
+            <div class="row g-4 reveal-up">
+                <div class="col-md-6">
+                    <div class="card video-card rounded-custom overflow-hidden border-0 shadow-sm" data-video-url="https://www.w3schools.com/html/mov_bbb.mp4">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1200&q=80" class="w-100" alt="Video Thumbnail">
+                            <div class="video-play-btn"><i class="ti ti-player-play"></i></div>
+                        </div>
+                        <div class="p-4 bg-white"><h5>Summer Campaign Reel</h5></div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card video-card rounded-custom overflow-hidden border-0 shadow-sm" data-video-url="https://www.w3schools.com/html/movie.mp4">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=80" class="w-100" alt="Video Thumbnail">
+                            <div class="video-play-btn"><i class="ti ti-player-play"></i></div>
+                        </div>
+                        <div class="p-4 bg-white"><h5>Behind The Scenes Mood</h5></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="featured" class="py-7 section-padding overflow-hidden">
+        <div class="container">
+            <div class="text-center mb-6 fade-in">
+                <h2 class="display-6 font-serif">Featured Editorial</h2>
+            </div>
+            <div class="carousel-container reveal-up position-relative">
+                <div class="custom-carousel d-flex gap-4">
+                    <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80" class="rounded-custom" alt="Featured 1"></div>
+                    <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" class="rounded-custom" alt="Featured 2"></div>
+                    <div class="carousel-slide"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" class="rounded-custom" alt="Featured 3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-6 bg-pastel-lavender text-center">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <div class="col-6 col-md-3">
+                    <h3 class="display-4 font-serif text-dark count" data-target="250">0</h3>
+                    <p class="text-muted text-uppercase tracking-wide small">Photos Projects</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="display-4 font-serif text-dark count" data-target="80">0</h3>
+                    <p class="text-muted text-uppercase tracking-wide small">Videos Produced</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="display-4 font-serif text-dark count" data-target="6">0</h3>
+                    <p class="text-muted text-uppercase tracking-wide small">Years Active</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="display-4 font-serif text-dark count" data-target="150">0</h3>
+                    <p class="text-muted text-uppercase tracking-wide small">K Followers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-7 section-padding">
+        <div class="container">
+            <div class="text-center mb-6 fade-in">
+                <h2 class="display-6 font-serif">Kind Words</h2>
+            </div>
+            <div class="row g-4 reveal-up">
+                <div class="col-md-4">
+                    <div class="card p-4 rounded-custom border-0 bg-pastel-mint h-100 shadow-sm">
+                        <div class="mb-3 text-warning"><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i></div>
+                        <p class="text-muted italic">"Working with Sophia was an effortless dream. She brought our brand palette to life perfectly."</p>
+                        <h6 class="mt-4 mb-0 font-serif">— Vogue Agency</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4 rounded-custom border-0 bg-pastel-pink h-100 shadow-sm">
+                        <div class="mb-3 text-warning"><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i></div>
+                        <p class="text-muted italic">"Absolute professional. Her aesthetic eye for minimal details elevated our winter drop."</p>
+                        <h6 class="mt-4 mb-0 font-serif">— Muse Label</h6>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4 rounded-custom border-0 bg-pastel-blue h-100 shadow-sm">
+                        <div class="mb-3 text-warning"><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i><i class="ti ti-star-filled"></i></div>
+                        <p class="text-muted italic">"Incredible sense of mood and light. The engagement on our videos tripled!"</p>
+                        <h6 class="mt-4 mb-0 font-serif">— Luminary Journal</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-6 section-padding bg-pastel-pink">
+        <div class="container">
+            <div class="text-center mb-5 fade-in">
+                <p class="text-muted tracking-wide text-uppercase small mb-1">Follow the Journey</p>
+                <h3 class="font-serif">@sophia.aura</h3>
+            </div>
+            <div class="row g-2 reveal-up">
+                <div class="col-4 col-md-2"><a href="#" class="insta-link"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded-custom" alt=""></a></div>
+                <div class="col-4 col-md-2"><a href="#" class="insta-link"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded-custom" alt=""></a></div>
+                <div class="col-4 col-md-2"><a href="#" class="insta-link"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded-custom" alt=""></a></div>
+                <div class="col-4 col-md-2"><a href="#" class="insta-link"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded-custom" alt=""></a></div>
+                <div class="col-4 col-md-2"><a href="#" class="insta-link"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded-custom" alt=""></a></div>
+                <div class="col-4 col-md-2"><a href="#" class="insta-link"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" class="img-fluid rounded-custom" alt=""></a></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-7 section-padding">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-5 reveal-left">
+                    <h2 class="display-6 font-serif mb-4">Let’s Create Magic Together</h2>
+                    <p class="text-muted mb-5">Open for bookings, digital brand campaigns, and creative art direction projects worldwide.</p>
+                    <div class="contact-channels d-flex flex-column gap-3">
+                        <a href="mailto:hello@aura.com" class="d-flex align-items-center gap-3 text-dark"><div class="channel-icon"><i class="ti ti-mail"></i></div> hello@aura.com</a>
+                        <a href="#" class="d-flex align-items-center gap-3 text-dark"><div class="channel-icon"><i class="ti ti-brand-instagram"></i></div> @sophia.aura</a>
+                        <a href="#" class="d-flex align-items-center gap-3 text-dark"><div class="channel-icon"><i class="ti ti-brand-tiktok"></i></div> @sophia.creates</a>
+                        <a href="https://wa.me/123456789" class="d-flex align-items-center gap-3 text-dark"><div class="channel-icon"><i class="ti ti-brand-whatsapp"></i></div> Send a Message</a>
+                    </div>
+                </div>
+                <div class="col-md-7 reveal-right">
+                    <form id="contactForm" class="card bg-glass p-5 rounded-custom border-0 shadow-sm">
+                        <div class="mb-3">
+                            <label class="form-label text-muted small">Your Name</label>
+                            <input type="text" class="form-control rounded-pill custom-input" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label text-muted small">Your Email</label>
+                            <input type="email" class="form-control rounded-pill custom-input" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label text-muted small">Project Idea</label>
+                            <textarea class="form-control rounded-4 custom-input" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-luxury w-100">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 bg-white border-top border-light text-center">
+        <div class="container">
+            <h4 class="font-serif tracking-wider mb-3">AURA.</h4>
+            <div class="d-flex justify-content-center gap-4 mb-4 text-muted small">
+                <a href="#home" class="text-reset">Home</a>
+                <a href="#about" class="text-reset">About</a>
+                <a href="#gallery" class="text-reset">Gallery</a>
+                <a href="#contact" class="text-reset">Contact</a>
+            </div>
+            <p class="text-muted small mb-0">&copy; 2026 Aura Portfolio. Built beautifully.</p>
+        </div>
+    </footer>
+
+    <div class="custom-lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img" src="" alt="">
+    </div>
+
+    <div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-custom overflow-hidden bg-dark">
+                <div class="modal-body p-0 position-relative">
+                    <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3 z-3" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <video id="modalVideo" class="w-100" controls></video>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tabler/core@1.0.0-beta20/dist/js/tabler.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
